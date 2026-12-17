@@ -36,8 +36,6 @@ public class Main {
 
         boolean eligible = checker.evaluate(candidate, job);
 
-        System.out.println();
-
         if (eligible) {
             System.out.println("Final Result : ELIGIBLE");
         } else {
